@@ -3,6 +3,11 @@
 **Capstone Project Asah 2026** (*led by Dicoding, supported by GoTo*)  
 **ID Tim**: `A26-CS153` | **UMKM Mitra**: Warung Sembako Mbak Hesti (Kedaton, Bandar Lampung)  
 **Modul**: Data Science Specialist (Data Wrangling, EDA, Visualisasi, Dasbor Streamlit, Feature Engineering, & Eksperimen Clustering)
+🔗 Tautan Cepat:
+
+Live Interactive Dashboard (Streamlit): [Buka Dasbor Persediaan](https://asah2026-a26-cs153-inventory-analytics-39uekzurfqxa6hpcn7fssp.streamlit.app/)
+Kaggle Notebook (End-to-End Analysis & Clustering): [Lihat Notebook di Kaggle](https://www.kaggle.com/code/arismulyadi/notebook553b91f407)
+Kaggle Dataset (Anonymized Public Dataset): [Lihat Dataset di Kaggle](https://www.kaggle.com/datasets/arismulyadi/master-produk-persediaan)
 
 ---
 
